@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Attendance Intelligence Engine
 
 > Don't just calculate attendance. Understand, verify and protect it.
@@ -40,3 +41,7 @@ python -m unittest discover -s backend/tests -v
 
 ## Author
 Manoj Kumar Girod
+=======
+# Student-Attendance-intelligent
+An intelligent student attendance management and prediction platform.
+>>>>>>> 724e9c45b7e4b45b8bbbe5450c4904305cd6b018
