@@ -1,7 +1,4 @@
-<<<<<<< HEAD
 
-# Attendance Intelligence Engine
-=======
 # 🎓 Student Attendance Prediction
 ### Attendance Intelligence Engine
 >>>>>>> 97eeed3 (Update professional project README)
