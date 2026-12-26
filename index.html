@@ -1,54 +1,94 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0B1026">
-    <title>menoozzzz attendance prediction</title>
+    <meta name="theme-color" content="#0C0D0F">
+    <title>Attendance Intelligence Engine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="page-shell">
         <header class="site-header">
-            <a class="brand" href="#top" aria-label="menoozzzz attendance prediction home">
-                <span class="brand-mark" aria-hidden="true">m</span>
-                <span class="brand-name">menoozzzz attendance prediction</span>
-            </a>
-            <nav class="top-nav" aria-label="Main navigation">
-                <a href="#calculator">Calculator</a>
-                <a href="#overview">Overview</a>
-                <a href="#subjects">Subjects</a>
-                <a href="#calendar">Calendar</a>
-                <a href="#reports">Reports</a>
-                <a href="#planner">Planner</a>
-                <a href="#quest">Quest</a>
-            </nav>
-            <div class="header-tools">
-                <div class="header-status"><span class="status-dot" aria-hidden="true"></span>Attendance tracker</div>
-                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
-                    <span id="theme-icon" aria-hidden="true">&#9788;</span>
-                    <span id="theme-label">Light mode</span>
-                </button>
+            <div class="site-header-inner">
+                <a class="brand" href="#top" aria-label="Attendance Intelligence Engine home">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+                            <path d="M8 1.5L14 13.5H11.2L9.9 10.6H6.1L4.8 13.5H2L8 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                            <circle cx="8" cy="7.5" r="1.2" fill="currentColor"/>
+                        </svg>
+                    </span>
+                    <span class="brand-text">
+                        <span class="brand-name">Attendance Intelligence</span>
+                        <span class="brand-sub">Engine</span>
+                    </span>
+                </a>
+                <nav class="top-nav" aria-label="Main navigation">
+                    <a href="#executive-summary">Summary</a>
+                    <a href="#calculator">Calculator</a>
+                    <a href="#reality-check">Reality Check</a>
+                    <a href="#evidence-vault">Evidence</a>
+                    <a href="#risk-radar">Risk Radar</a>
+                    <a href="#simulator">Simulator</a>
+                    <a href="#assistant">Assistant</a>
+                    <a href="#subjects">Subjects</a>
+                    <a href="#calendar">Calendar</a>
+                    <a href="#reports">Reports</a>
+                </nav>
+                <div class="header-tools">
+                    <div class="header-status"><span class="status-dot" aria-hidden="true"></span><span>75% rule</span></div>
+                    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+                        <span id="theme-icon" aria-hidden="true">&#9788;</span>
+                        <span id="theme-label">Light mode</span>
+                    </button>
+                </div>
             </div>
         </header>
 
         <main id="top" class="dashboard">
-            <section id="calculator" class="calculator-hero" aria-labelledby="page-title">
-                <div class="intro">
-                    <p class="eyebrow"><span></span> YOUR ATTENDANCE, INSTANTLY</p>
-                    <h1 id="page-title">Calculate Your <span>Attendance</span></h1>
-                    <p class="intro-copy">Enter your class totals for your 75% status, safe misses, and classes needed.</p>
+            <section id="executive-summary" class="exec-summary" aria-label="Attendance executive summary">
+                <div class="exec-summary-head">
+                    <div>
+                        <p class="eyebrow"><span></span> Attendance Intelligence Engine</p>
+                        <h1 id="page-title">Don't just calculate attendance. Understand, verify and protect it.</h1>
+                    </div>
+                    <span class="exec-mode-badge" id="storage-mode-badge">Local workspace</span>
                 </div>
+                <div class="exec-grid">
+                    <article id="exec-card-attendance" class="exec-card" data-tone="neutral">
+                        <span class="exec-index">01 · CURRENT STANDING</span>
+                        <strong id="exec-attendance-value" class="exec-value">—</strong>
+                        <p id="exec-attendance-sub" class="exec-sub">No snapshot saved yet. Enter class totals below.</p>
+                    </article>
+                    <article id="exec-card-attention" class="exec-card" data-tone="neutral">
+                        <span class="exec-index">02 · NEEDS ATTENTION</span>
+                        <strong id="exec-attention-value" class="exec-value">None</strong>
+                        <p id="exec-attention-sub" class="exec-sub">No subjects below 75% or unverified discrepancies logged.</p>
+                    </article>
+                    <article id="exec-card-action" class="exec-card exec-card-action" data-tone="neutral">
+                        <span class="exec-index">03 · NEXT STEP</span>
+                        <strong id="exec-action-value" class="exec-value">Record your totals</strong>
+                        <div class="exec-action-row">
+                            <p id="exec-action-sub" class="exec-sub">Calculate current attendance to unlock recovery guidance.</p>
+                            <a id="exec-action-link" class="exec-link" href="#calculator">Open calculator &#8594;</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="calculator" class="calculator-hero" aria-labelledby="calculator-title">
 
                 <div class="workspace">
                     <section class="calculator-panel" aria-labelledby="calculator-title">
                         <div class="section-heading">
                             <div>
-                                <p class="section-kicker">YOUR NUMBERS</p>
+                                <p class="section-kicker">INPUTS</p>
                                 <h2 id="calculator-title">Attendance calculator</h2>
                             </div>
-                            <span class="target-chip"><span class="target-chip-dot"></span> 75% requirement</span>
+                            <span class="target-chip"><span class="target-chip-dot" aria-hidden="true"></span> 75% target</span>
                         </div>
 
                         <form id="attendance-form">
@@ -74,7 +114,11 @@
                                 <span class="button-arrow" aria-hidden="true">&#8599;</span>
                             </button>
                         </form>
-                        <p class="privacy-note"><span aria-hidden="true">&#9679;</span> Your numbers stay in this browser</p>
+
+                        <div class="panel-footnote">
+                            <p class="privacy-note"><span aria-hidden="true"></span> Stored locally in this browser only</p>
+                            <span class="formula-hint">Target = 3/4 conducted</span>
+                        </div>
                     </section>
 
                     <section id="results" class="results-panel" aria-labelledby="results-title" aria-live="polite" hidden>
@@ -88,23 +132,71 @@
 
                         <div class="result-overview">
                             <div class="progress-ring" role="meter" aria-label="Current attendance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-meter">
-                                <svg viewBox="0 0 140 140" aria-hidden="true">
-                                    <defs>
-                                        <linearGradient id="attendance-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
-                                            <stop offset="0%" stop-color="#48e4f2"></stop>
-                                            <stop offset="55%" stop-color="#a578ff"></stop>
-                                            <stop offset="100%" stop-color="#ff69c7"></stop>
-                                        </linearGradient>
-                                    </defs>
-                                    <circle class="ring-track" cx="70" cy="70" r="58"></circle>
-                                    <circle class="ring-progress" cx="70" cy="70" r="58"></circle>
+                                <svg viewBox="0 0 200 200" aria-hidden="true">
+                                    <circle class="ring-bezel" cx="100" cy="100" r="71"></circle>
+                                    <circle class="ring-inner-guide" cx="100" cy="100" r="46"></circle>
+                                    <g class="ring-ticks">
+                                        <line class="ring-tick major" x1="100" y1="27" x2="100" y2="33"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(18 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(36 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(54 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(72 100 100)"></line>
+                                        <line class="ring-tick major" x1="100" y1="27" x2="100" y2="33" transform="rotate(90 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(108 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(126 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(144 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(162 100 100)"></line>
+                                        <line class="ring-tick major" x1="100" y1="27" x2="100" y2="33" transform="rotate(180 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(198 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(216 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(234 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(252 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(288 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(306 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(324 100 100)"></line>
+                                        <line class="ring-tick" x1="100" y1="28" x2="100" y2="31" transform="rotate(342 100 100)"></line>
+                                    </g>
+                                    <g transform="rotate(-90 100 100)">
+                                        <circle class="ring-track" cx="100" cy="100" r="58"></circle>
+                                        <circle class="ring-progress" cx="100" cy="100" r="58"></circle>
+                                    </g>
+                                    <line class="ring-threshold-line" x1="30" y1="100" x2="50" y2="100"></line>
+                                    <circle class="ring-threshold-dot" cx="29" cy="100" r="2.2"></circle>
+                                    <text class="ring-scale-label ring-scale-threshold" x="23" y="100" text-anchor="end" dominant-baseline="central">75%</text>
+                                    <text class="ring-scale-label" x="100" y="19" text-anchor="middle" dominant-baseline="central">0</text>
+                                    <text class="ring-scale-label" x="180" y="100" text-anchor="start" dominant-baseline="central">25</text>
+                                    <text class="ring-scale-label" x="100" y="182" text-anchor="middle" dominant-baseline="central">50</text>
                                 </svg>
                                 <div class="ring-label">
                                     <strong id="percentage-value">0%</strong>
                                     <span>attendance</span>
                                 </div>
                             </div>
-                            <p id="guidance" class="guidance"></p>
+                            <div class="result-summary-copy">
+                                <p id="guidance" class="guidance"></p>
+                                <div id="action-card" class="action-card">
+                                    <span id="action-icon" class="action-icon" aria-hidden="true"></span>
+                                    <div>
+                                        <p id="action-label" class="action-label"></p>
+                                        <p id="action-message" class="action-message"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="metric-grid" aria-label="Attendance totals">
+                            <div class="metric-item">
+                                <span class="metric-label">Conducted</span>
+                                <strong id="conducted-total">0</strong>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Attended</span>
+                                <strong id="attended-total">0</strong>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Missed</span>
+                                <strong id="missed-total">0</strong>
+                            </div>
                         </div>
 
                         <section id="roast-card" class="roast-card" aria-live="polite" aria-label="Attendance reaction">
@@ -119,32 +211,6 @@
                             </div>
                             <div class="confetti" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
                         </section>
-
-                        <div class="metric-grid" aria-label="Attendance totals">
-                            <div class="metric-item">
-                                <span class="metric-icon metric-icon-blue" aria-hidden="true">&#9632;</span>
-                                <span class="metric-label">Conducted</span>
-                                <strong id="conducted-total">0</strong>
-                            </div>
-                            <div class="metric-item">
-                                <span class="metric-icon metric-icon-pink" aria-hidden="true">&#9632;</span>
-                                <span class="metric-label">Attended</span>
-                                <strong id="attended-total">0</strong>
-                            </div>
-                            <div class="metric-item">
-                                <span class="metric-icon metric-icon-violet" aria-hidden="true">&#9632;</span>
-                                <span class="metric-label">Missed</span>
-                                <strong id="missed-total">0</strong>
-                            </div>
-                        </div>
-
-                        <div id="action-card" class="action-card">
-                            <span id="action-icon" class="action-icon" aria-hidden="true"></span>
-                            <div>
-                                <p id="action-label" class="action-label"></p>
-                                <p id="action-message" class="action-message"></p>
-                            </div>
-                        </div>
                     </section>
                 </div>
             </section>
@@ -152,16 +218,16 @@
             <section id="overview" class="overview-dashboard" aria-labelledby="overview-title">
                 <div class="dashboard-heading">
                     <div>
-                        <p class="section-kicker">YOUR SEMESTER AT A GLANCE</p>
-                        <h2 id="overview-title">Visual dashboard</h2>
+                        <p class="section-kicker">SEMESTER OVERVIEW</p>
+                        <h2 id="overview-title">Attendance dashboard</h2>
                     </div>
                     <span id="dashboard-source-note" class="source-note">Latest manual calculator entry</span>
                 </div>
                 <div id="dashboard-empty" class="dashboard-empty">
-                    <span class="empty-mark" aria-hidden="true">&#9678;</span>
+                    <span class="empty-mark" aria-hidden="true"></span>
                     <div>
                         <strong>No attendance snapshot yet</strong>
-                        <p>Enter your class totals in the calculator to populate this dashboard.</p>
+                        <p>Enter your class totals in the calculator above to populate your metrics and threshold bar.</p>
                     </div>
                 </div>
                 <div id="dashboard-content" class="dashboard-content" hidden>
@@ -172,17 +238,27 @@
                                 <span id="dashboard-status" class="dashboard-status"></span>
                             </div>
                             <strong id="dashboard-percentage" class="dashboard-percentage">0%</strong>
-                            <div class="dashboard-progress-track" role="meter" aria-label="Overall attendance progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="dashboard-meter">
-                                <span id="dashboard-progress" class="dashboard-progress-fill"></span>
-                                <span class="target-marker" aria-hidden="true"></span>
+                            <div class="dashboard-meter-wrap">
+                                <div class="dashboard-progress-track" role="meter" aria-label="Overall attendance progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="dashboard-meter">
+                                    <span id="dashboard-progress" class="dashboard-progress-fill"></span>
+                                    <span class="target-marker" aria-hidden="true"></span>
+                                </div>
+                                <div class="dashboard-ruler" aria-hidden="true">
+                                    <span>0%</span>
+                                    <span>25%</span>
+                                    <span>50%</span>
+                                    <span class="dashboard-progress-label">75% target</span>
+                                    <span>100%</span>
+                                </div>
                             </div>
-                            <span class="dashboard-progress-label">75% target</span>
                         </article>
-                        <article class="dashboard-card"><span>Conducted</span><strong id="dashboard-conducted">0</strong><small>classes</small></article>
-                        <article class="dashboard-card"><span>Attended</span><strong id="dashboard-attended">0</strong><small>classes</small></article>
-                        <article class="dashboard-card"><span>Missed</span><strong id="dashboard-missed">0</strong><small>classes</small></article>
-                        <article class="dashboard-card"><span>Safe to miss</span><strong id="dashboard-safe-skips">0</strong><small>consecutive classes</small></article>
-                        <article class="dashboard-card"><span>To reach target</span><strong id="dashboard-needed">0</strong><small>consecutive classes</small></article>
+                        <div class="dashboard-stat-matrix">
+                            <article class="dashboard-card"><span>Conducted</span><strong id="dashboard-conducted">0</strong><small>total classes</small></article>
+                            <article class="dashboard-card"><span>Attended</span><strong id="dashboard-attended">0</strong><small>present</small></article>
+                            <article class="dashboard-card"><span>Missed</span><strong id="dashboard-missed">0</strong><small>absent</small></article>
+                            <article class="dashboard-card dashboard-card-safe"><span>Safe to miss</span><strong id="dashboard-safe-skips">0</strong><small>consecutive</small></article>
+                            <article class="dashboard-card dashboard-card-need"><span>To reach 75%</span><strong id="dashboard-needed">0</strong><small>consecutive</small></article>
+                        </div>
                     </div>
                     <div class="dashboard-subjects">
                         <div class="dashboard-subject-heading">
@@ -190,88 +266,16 @@
                             <span id="improvement-count" class="source-note">No subjects need attention</span>
                         </div>
                         <div id="dashboard-subject-list" class="dashboard-subject-list"></div>
-                        <p id="dashboard-subject-empty" class="dashboard-subject-empty">Add subjects below to compare attendance and find areas to improve.</p>
+                        <p id="dashboard-subject-empty" class="dashboard-subject-empty">Add subjects below to compare attendance against the 75% benchmark.</p>
                     </div>
                 </div>
-            </section>
-
-            <section id="quest" class="quest-panel" aria-labelledby="quest-title">
-                <div class="quest-heading">
-                    <div>
-                        <p class="section-kicker">YOUR ATTENDANCE, YOUR PROGRESSION</p>
-                        <h2 id="quest-title">Attendance Quest</h2>
-                        <p class="quest-intro">Earn progress from recorded attendance sessions. Planner previews and calculator refreshes never grant XP.</p>
-                    </div>
-                    <span class="quest-source-badge"><span aria-hidden="true">&#10022;</span> Record-powered</span>
-                </div>
-
-                <p id="quest-feedback" class="quest-feedback" role="status" aria-live="polite"></p>
-
-                <div class="quest-summary-grid">
-                    <article class="quest-level-card">
-                        <div class="quest-level-top">
-                            <span class="quest-level-emblem" aria-hidden="true">&#9733;</span>
-                            <div><span class="quest-label">CURRENT LEVEL</span><strong id="quest-level">Level 1</strong></div>
-                            <strong id="quest-xp" class="quest-total-xp">0 XP</strong>
-                        </div>
-                        <div class="quest-xp-track" role="progressbar" aria-label="Progress to next level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="quest-xp-meter">
-                            <span id="quest-xp-progress"></span>
-                        </div>
-                        <div class="quest-xp-caption"><span id="quest-xp-current">0 XP</span><span id="quest-xp-next">100 XP to Level 2</span></div>
-                    </article>
-                    <article class="quest-stat-card">
-                        <span class="quest-stat-icon" aria-hidden="true">&#128293;</span>
-                        <span class="quest-label">CURRENT STREAK</span>
-                        <strong id="quest-current-streak">0</strong>
-                        <small>attended sessions</small>
-                    </article>
-                    <article class="quest-stat-card">
-                        <span class="quest-stat-icon best-streak-icon" aria-hidden="true">&#10024;</span>
-                        <span class="quest-label">BEST STREAK</span>
-                        <strong id="quest-best-streak">0</strong>
-                        <small>attended sessions</small>
-                    </article>
-                </div>
-
-                <div class="quest-content-grid">
-                    <section class="quest-subsection" aria-labelledby="weekly-quests-title">
-                        <div class="quest-section-heading">
-                            <div><p class="section-kicker">WEEK OF <span id="quest-week-label"></span></p><h3 id="weekly-quests-title">Weekly quests</h3></div>
-                            <span id="quest-week-xp" class="quest-week-reward">+0 XP</span>
-                        </div>
-                        <div id="quest-list" class="quest-list"></div>
-                        <p class="quest-method-note">Progress counts only sessions recorded in your attendance calendar. Weeks run Monday to Sunday in your local calendar.</p>
-                        <p class="quest-method-note streak-method-note">Streaks count attended sessions across logged dates. A missed session ends the run; mixed dates break it because within-day order is unknown. Unlogged dates are not counted as absences.</p>
-                        <div class="quest-week-confirm">
-                            <div><strong>Perfect Week verification</strong><p>Confirm that every class scheduled this week has been logged. Editing this week's calendar later will ask you to confirm again.</p></div>
-                            <button id="quest-confirm-week" class="secondary-button" type="button">Confirm week is fully logged</button>
-                        </div>
-                    </section>
-
-                    <section class="quest-subsection achievements-section" aria-labelledby="achievements-title">
-                        <div class="quest-section-heading">
-                            <div><p class="section-kicker">EARNED, NOT ASSUMED</p><h3 id="achievements-title">Achievements</h3></div>
-                            <span id="achievement-count" class="quest-week-reward">0 unlocked</span>
-                        </div>
-                        <div id="achievement-list" class="achievement-list"></div>
-                    </section>
-                </div>
-
-                <div class="quest-milestones">
-                    <div class="quest-section-heading">
-                        <div><p class="section-kicker">YOUR RECORD, YOUR MOMENTUM</p><h3>Recent milestones</h3></div>
-                        <span id="quest-record-summary" class="quest-summary-note">No calendar sessions recorded</span>
-                    </div>
-                    <div id="quest-milestone-list" class="quest-milestone-list"></div>
-                </div>
-                <p class="quest-storage-note">Quest progress is derived from calendar records and subject data stored in this browser. It is not cloud-synced. XP: +10 per attended session, +30 per completed weekly quest, +25 per unlocked achievement. Level thresholds: 0, 100, 250, then +200 XP per level.</p>
             </section>
 
             <div id="subjects" class="support-grid" aria-label="Subject tracker and attendance history">
                 <section class="support-panel subjects-panel" aria-labelledby="subjects-title">
                     <div class="support-heading">
                         <div>
-                            <p class="section-kicker">STAY ON TOP OF EVERY CLASS</p>
+                            <p class="section-kicker">COURSE LEDGER</p>
                             <h2 id="subjects-title">Subject-wise attendance</h2>
                         </div>
                         <span id="subject-count" class="count-badge">0 subjects</span>
@@ -283,11 +287,11 @@
                             <input id="subject-name" name="subjectName" type="text" maxlength="60" placeholder="e.g. Data Structures" required>
                         </div>
                         <div class="subject-field">
-                            <label for="subject-conducted">Classes conducted</label>
+                            <label for="subject-conducted">Conducted</label>
                             <input id="subject-conducted" name="subjectConducted" type="number" min="0" step="1" inputmode="numeric" value="0" required>
                         </div>
                         <div class="subject-field">
-                            <label for="subject-attended">Classes attended</label>
+                            <label for="subject-attended">Attended</label>
                             <input id="subject-attended" name="subjectAttended" type="number" min="0" step="1" inputmode="numeric" value="0" required>
                         </div>
                         <div class="subject-form-actions">
@@ -302,7 +306,7 @@
                 <section class="support-panel history-panel" aria-labelledby="history-title">
                     <div class="support-heading">
                         <div>
-                            <p class="section-kicker">YOUR LAST FIVE CHECKS</p>
+                            <p class="section-kicker">LAST FIVE CHECKS</p>
                             <h2 id="history-title">Attendance history</h2>
                         </div>
                         <button id="clear-history" class="text-button clear-history-button" type="button">Clear history</button>
@@ -315,9 +319,9 @@
             <section id="calendar" class="feature-panel calendar-panel" aria-labelledby="calendar-title">
                 <div class="feature-heading">
                     <div>
-                        <p class="section-kicker">DATE-BY-DATE TRACKING</p>
+                        <p class="section-kicker">DATE LOG</p>
                         <h2 id="calendar-title">Attendance calendar</h2>
-                        <p class="feature-description">Calendar records are stored separately from your manual calculator totals.</p>
+                        <p class="feature-description">Calendar entries are tracked separately from your manual calculator totals.</p>
                     </div>
                     <div class="month-navigation">
                         <button id="calendar-prev" class="icon-button" type="button" aria-label="Previous month" title="Previous month">&#8592;</button>
@@ -349,10 +353,16 @@
                         <form id="calendar-record-form" class="calendar-record-form">
                             <h3>Record selected date</h3>
                             <p id="calendar-selected-label" class="selected-date-label"></p>
-                            <label for="calendar-attended">Classes attended</label>
-                            <input id="calendar-attended" type="number" min="0" step="1" inputmode="numeric" value="0" required>
-                            <label for="calendar-missed">Classes missed</label>
-                            <input id="calendar-missed" type="number" min="0" step="1" inputmode="numeric" value="0" required>
+                            <div class="calendar-form-fields">
+                                <div class="calendar-form-field">
+                                    <label for="calendar-attended">Attended</label>
+                                    <input id="calendar-attended" type="number" min="0" step="1" inputmode="numeric" value="0" required>
+                                </div>
+                                <div class="calendar-form-field">
+                                    <label for="calendar-missed">Missed</label>
+                                    <input id="calendar-missed" type="number" min="0" step="1" inputmode="numeric" value="0" required>
+                                </div>
+                            </div>
                             <p id="calendar-feedback" class="inline-feedback" role="status"></p>
                             <div class="calendar-form-actions">
                                 <button id="calendar-save" class="small-primary-button" type="submit">Save date</button>
@@ -362,47 +372,348 @@
                     </aside>
                 </div>
                 <div class="calendar-import-row">
-                    <p>Importing calendar totals will replace the calculator fields and create a manual snapshot only after confirmation.</p>
+                    <p>Importing calendar totals replaces the calculator fields and logs a snapshot only after confirmation.</p>
                     <button id="calendar-import" class="secondary-button" type="button">Use all calendar totals in calculator</button>
                 </div>
             </section>
 
-            <section id="reports" class="feature-panel reports-panel" aria-labelledby="reports-title">
+            <section id="reality-check" class="feature-panel aie-module" aria-labelledby="rc-title">
                 <div class="feature-heading">
                     <div>
-                        <p class="section-kicker">READY TO SHARE</p>
-                        <h2 id="reports-title">Attendance reports</h2>
-                        <p class="feature-description">Exports use your latest calculator snapshot and saved subject records.</p>
+                        <p class="section-kicker">SIGNATURE VERIFICATION ENGINE</p>
+                        <h2 id="rc-title">Attendance Reality Check</h2>
+                        <p class="feature-description">Compare your personal attendance log against college portal entries to detect mismatches and missing records.</p>
+                    </div>
+                    <span class="source-note" id="rc-dataset-summary">Personal: 0 · Portal: 0 · CSV imports: 0</span>
+                </div>
+
+                <p class="aie-notice">Manual entry and CSV import only — this app does not connect to or scrape unauthorized college ERP portals.</p>
+
+                <div class="rc-summary-strip" aria-label="Comparison counts">
+                    <div class="rc-kpi"><span class="rc-kpi-label">Matched</span><strong id="rc-count-matched" class="is-ok">0</strong></div>
+                    <div class="rc-kpi"><span class="rc-kpi-label">Mismatches</span><strong id="rc-count-mismatch" class="is-err">0</strong></div>
+                    <div class="rc-kpi"><span class="rc-kpi-label">Missing</span><strong id="rc-count-missing" class="is-warn">0</strong></div>
+                    <div class="rc-kpi"><span class="rc-kpi-label">Incomplete</span><strong id="rc-count-incomplete">0</strong></div>
+                    <div class="rc-kpi"><span class="rc-kpi-label">Open verify</span><strong id="rc-count-open" class="is-accent">0</strong></div>
+                </div>
+
+                <div class="rc-input-split">
+                    <form id="rc-record-form" class="rc-form">
+                        <h3>Add record manually</h3>
+                        <div class="rc-form-grid">
+                            <div>
+                                <label for="rc-source">Dataset</label>
+                                <select id="rc-source" class="aie-select">
+                                    <option value="personal">Personal attendance</option>
+                                    <option value="portal">College portal record</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="rc-status">Status</label>
+                                <select id="rc-status" class="aie-select">
+                                    <option value="present">Present</option>
+                                    <option value="absent">Absent</option>
+                                    <option value="incomplete">Incomplete</option>
+                                </select>
+                            </div>
+                            <div class="span-2">
+                                <label for="rc-subject">Subject</label>
+                                <input id="rc-subject" type="text" list="rc-subject-options" maxlength="60" placeholder="e.g. Data Structures" required>
+                                <datalist id="rc-subject-options"></datalist>
+                            </div>
+                            <div>
+                                <label for="rc-date">Class date</label>
+                                <input id="rc-date" type="date" required>
+                            </div>
+                            <div>
+                                <label for="rc-slot">Slot / period (optional)</label>
+                                <input id="rc-slot" type="text" maxlength="24" placeholder="e.g. Period 1">
+                            </div>
+                            <div class="span-2">
+                                <label for="rc-note">Note (optional)</label>
+                                <input id="rc-note" type="text" maxlength="160" placeholder="e.g. Signed attendance sheet">
+                            </div>
+                        </div>
+                        <button type="submit" class="small-primary-button">Save &amp; compare</button>
+                    </form>
+
+                    <div class="rc-csv-box">
+                        <div class="rc-csv-head">
+                            <h3>Import CSV records</h3>
+                            <button type="button" id="rc-download-sample" class="text-button edit-button">Download sample CSV</button>
+                        </div>
+                        <div class="rc-csv-row">
+                            <div>
+                                <label for="rc-csv-target">Import into</label>
+                                <select id="rc-csv-target" class="aie-select">
+                                    <option value="portal">College portal dataset</option>
+                                    <option value="personal">Personal dataset</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="rc-csv-file">Upload .csv file (max 2 MB)</label>
+                                <input id="rc-csv-file" type="file" accept=".csv,text/csv" class="aie-file-input">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="rc-csv-paste">Or paste CSV rows (headers: subject, date, status, optional slot/note)</label>
+                            <textarea id="rc-csv-paste" class="aie-textarea" rows="3" placeholder="subject,date,slot,status&#10;Data Structures,2026-12-22,Period 1,Present"></textarea>
+                        </div>
+                        <div class="rc-csv-actions">
+                            <button type="button" id="rc-csv-parse-text" class="secondary-button">Preview pasted CSV</button>
+                            <button type="button" id="rc-csv-confirm" class="small-primary-button" disabled>Confirm import</button>
+                        </div>
+                        <p id="rc-csv-preview" class="inline-feedback" role="status"></p>
                     </div>
                 </div>
-                <div class="report-actions">
-                    <button id="download-csv" class="report-button" type="button"><span aria-hidden="true">&#8595;</span> Download CSV</button>
-                    <button id="download-pdf" class="report-button report-button-secondary" type="button"><span aria-hidden="true">&#8595;</span> Download PDF</button>
-                    <p id="report-feedback" class="inline-feedback" role="status"></p>
+
+                <p id="rc-feedback" class="inline-feedback" role="status"></p>
+
+                <div class="aie-toolbar">
+                    <div class="aie-filter-group" role="group" aria-label="Filter comparison results">
+                        <button type="button" class="aie-chip is-active" data-rc-filter="all">All</button>
+                        <button type="button" class="aie-chip" data-rc-filter="mismatch">Mismatches</button>
+                        <button type="button" class="aie-chip" data-rc-filter="missing">Missing</button>
+                        <button type="button" class="aie-chip" data-rc-filter="verify">Needs verification</button>
+                        <button type="button" class="aie-chip" data-rc-filter="matched">Matched</button>
+                        <button type="button" class="aie-chip" data-rc-filter="incomplete">Incomplete</button>
+                    </div>
+                    <input id="rc-search" type="search" class="aie-search" placeholder="Search subject or date…">
                 </div>
+
+                <div id="rc-results-list" class="rc-results-list" aria-live="polite"></div>
+            </section>
+
+            <div class="aie-dual-grid">
+                <section id="evidence-vault" class="feature-panel aie-module" aria-labelledby="ev-title">
+                    <div class="feature-heading">
+                        <div>
+                            <p class="section-kicker">PROOF MANAGEMENT</p>
+                            <h2 id="ev-title">Evidence Vault</h2>
+                            <p class="feature-description">Attach screenshots (PNG, JPG, WEBP) or PDFs (max 5 MB) with magic-byte verification and personal notes. Stored securely in your browser (IndexedDB).</p>
+                        </div>
+                        <span id="ev-count" class="count-badge">0 items</span>
+                    </div>
+
+                    <form id="ev-form" class="ev-form">
+                        <input type="hidden" id="ev-discrepancy-key" value="">
+                        <div class="ev-form-grid">
+                            <div>
+                                <label for="ev-subject">Subject</label>
+                                <input id="ev-subject" type="text" maxlength="60" placeholder="e.g. Operating Systems" required>
+                            </div>
+                            <div>
+                                <label for="ev-date">Class date</label>
+                                <input id="ev-date" type="date" required>
+                            </div>
+                            <div>
+                                <label for="ev-status">Evidence status</label>
+                                <select id="ev-status" class="aie-select">
+                                    <option value="no_evidence">No evidence</option>
+                                    <option value="attached" selected>Evidence attached</option>
+                                    <option value="under_review">Under review</option>
+                                    <option value="resolved">Resolved</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="ev-file">File (PNG/JPG/WEBP/PDF, ≤ 5 MB)</label>
+                                <input id="ev-file" type="file" accept=".png,.jpg,.jpeg,.webp,.pdf" class="aie-file-input">
+                            </div>
+                            <div class="span-2">
+                                <label for="ev-notes">Personal note</label>
+                                <input id="ev-notes" type="text" maxlength="200" placeholder="e.g. Sent screenshot to faculty advisor on Dec 22">
+                            </div>
+                        </div>
+                        <button type="submit" class="small-primary-button">Save to vault</button>
+                    </form>
+                    <p id="ev-feedback" class="inline-feedback" role="status"></p>
+
+                    <div id="ev-preview-panel" class="ev-preview-panel" hidden>
+                        <div class="ev-preview-head">
+                            <strong id="ev-preview-title"></strong>
+                            <button type="button" id="ev-preview-close" class="text-button">Close</button>
+                        </div>
+                        <div id="ev-preview-body" class="ev-preview-body"></div>
+                    </div>
+
+                    <div class="aie-toolbar">
+                        <input id="ev-search" type="search" class="aie-search" placeholder="Search subject, file, note…">
+                        <input id="ev-filter-date" type="date" class="aie-date-filter" aria-label="Filter evidence by date">
+                        <select id="ev-filter-status" class="aie-select aie-select-compact" aria-label="Filter evidence by status">
+                            <option value="all">All statuses</option>
+                            <option value="no_evidence">No evidence</option>
+                            <option value="attached">Evidence attached</option>
+                            <option value="under_review">Under review</option>
+                            <option value="resolved">Resolved</option>
+                        </select>
+                    </div>
+                    <div id="ev-list" class="ev-list" aria-live="polite"></div>
+                </section>
+
+                <section id="change-history" class="feature-panel aie-module" aria-labelledby="ch-title">
+                    <div class="feature-heading">
+                        <div>
+                            <p class="section-kicker">AUDIT TRAIL</p>
+                            <h2 id="ch-title">Change History</h2>
+                            <p class="feature-description">Immutable chronological record of snapshots, edits, portal imports, discrepancies, and evidence updates.</p>
+                        </div>
+                        <span id="ch-count" class="count-badge">0 events</span>
+                    </div>
+                    <div class="aie-toolbar">
+                        <select id="ch-filter-entity" class="aie-select aie-select-compact" aria-label="Filter history by type">
+                            <option value="all">All events</option>
+                            <option value="snapshot">Snapshots</option>
+                            <option value="subject">Subjects</option>
+                            <option value="calendar">Calendar</option>
+                            <option value="personal_record">Personal records</option>
+                            <option value="portal_record">Portal records</option>
+                            <option value="portal_import">CSV imports</option>
+                            <option value="discrepancy">Discrepancies</option>
+                            <option value="evidence">Evidence</option>
+                        </select>
+                        <input id="ch-search" type="search" class="aie-search" placeholder="Search timeline…">
+                    </div>
+                    <ol id="ch-timeline" class="ch-timeline" aria-live="polite"></ol>
+                    <button type="button" id="ch-load-more" class="secondary-button" hidden>Show more</button>
+                </section>
+            </div>
+
+            <section id="risk-radar" class="feature-panel aie-module" aria-labelledby="rr-title">
+                <div class="feature-heading">
+                    <div>
+                        <p class="section-kicker">EXPLAINABLE RISK ENGINE</p>
+                        <h2 id="rr-title">Semester Risk Radar</h2>
+                        <p class="feature-description">Deterministic subject-level risk evaluation using your actual recorded totals, configurable target %, and remaining scheduled classes.</p>
+                    </div>
+                </div>
+                <div class="rr-summary-strip">
+                    <div class="rc-kpi"><span class="rc-kpi-label">Safe</span><strong id="rr-count-safe" class="is-ok">0</strong></div>
+                    <div class="rc-kpi"><span class="rc-kpi-label">Watch</span><strong id="rr-count-watch" class="is-warn">0</strong></div>
+                    <div class="rc-kpi"><span class="rc-kpi-label">Critical</span><strong id="rr-count-critical" class="is-err">0</strong></div>
+                    <div class="rc-kpi"><span class="rc-kpi-label">Insufficient data</span><strong id="rr-count-insufficient">0</strong></div>
+                </div>
+                <div id="rr-list" class="rr-list" aria-live="polite"></div>
+            </section>
+
+            <section id="simulator" class="feature-panel aie-module" aria-labelledby="sim-title">
+                <div class="feature-heading">
+                    <div>
+                        <p class="section-kicker">SANDBOXED PROJECTIONS</p>
+                        <h2 id="sim-title">Attendance Scenario Simulator</h2>
+                        <p class="feature-description">Test hypothetical scenarios without touching your saved attendance records.</p>
+                    </div>
+                </div>
+                <div class="sim-presets" role="group" aria-label="Quick scenarios">
+                    <button type="button" class="aie-chip" data-sim-preset="attend5">Attend next 5</button>
+                    <button type="button" class="aie-chip" data-sim-preset="miss2">Miss next 2</button>
+                    <button type="button" class="aie-chip" data-sim-preset="all-remaining">Attend all remaining</button>
+                    <button type="button" class="aie-chip" data-sim-preset="reach75">Exact classes to reach 75%</button>
+                </div>
+                <form id="sim-form" class="sim-form">
+                    <div>
+                        <label for="sim-source">Baseline</label>
+                        <select id="sim-source" class="aie-select"></select>
+                    </div>
+                    <div>
+                        <label for="sim-target">Target %</label>
+                        <input id="sim-target" type="number" min="1" max="100" step="0.5" value="75">
+                    </div>
+                    <div>
+                        <label for="sim-attend">Attend next</label>
+                        <input id="sim-attend" type="number" min="0" step="1" value="5">
+                    </div>
+                    <div>
+                        <label for="sim-miss">Miss next</label>
+                        <input id="sim-miss" type="number" min="0" step="1" value="0">
+                    </div>
+                    <button type="submit" class="small-primary-button">Run scenario</button>
+                </form>
+                <p id="sim-feedback" class="inline-feedback" role="status"></p>
+                <div id="sim-output" class="sim-output" hidden>
+                    <div class="sim-pair">
+                        <div class="planner-current">
+                            <p class="section-kicker">CURRENT</p>
+                            <strong id="sim-current-pct">0%</strong>
+                            <p id="sim-current-label"></p>
+                        </div>
+                        <div class="sim-arrow-col">
+                            <span id="sim-delta" class="sim-delta">+0.00%</span>
+                            <span aria-hidden="true">&#8594;</span>
+                        </div>
+                        <div class="planner-preview">
+                            <p class="section-kicker">PROJECTED</p>
+                            <strong id="sim-proj-pct">0%</strong>
+                            <p id="sim-proj-label"></p>
+                        </div>
+                    </div>
+                    <p id="sim-note" class="sim-note"></p>
+                </div>
+            </section>
+
+            <section id="assistant" class="feature-panel aie-module" aria-labelledby="asst-title">
+                <div class="feature-heading">
+                    <div>
+                        <p class="section-kicker">LOCAL DATA INTERPRETER</p>
+                        <h2 id="asst-title">Smart Attendance Assistant</h2>
+                        <p class="feature-description">Answers questions directly from your stored subjects, calendar, Reality Check, and Evidence Vault. Zero external AI APIs or fabricated records.</p>
+                    </div>
+                </div>
+                <div class="asst-prompts">
+                    <button type="button" class="aie-chip" data-asst-prompt="Which subject has my lowest attendance?">Lowest subject?</button>
+                    <button type="button" class="aie-chip" data-asst-prompt="Which records need verification?">Records needing verification?</button>
+                    <button type="button" class="aie-chip" data-asst-prompt="How many classes do I need to attend?">Classes needed for 75%?</button>
+                    <button type="button" class="aie-chip" data-asst-prompt="Why is my subject at risk?">Why are subjects at risk?</button>
+                    <button type="button" class="aie-chip" data-asst-prompt="What will my attendance be after 10 classes?">After 10 classes?</button>
+                </div>
+                <div id="assistant-messages" class="asst-messages" aria-live="polite">
+                    <div class="asst-msg is-assistant">
+                        <p>Ask me about your lowest subject, discrepancies needing verification, classes needed for 75%, safe absences, or hypothetical projections.</p>
+                    </div>
+                </div>
+                <form id="assistant-form" class="asst-form">
+                    <input id="assistant-input" type="text" maxlength="200" placeholder="Ask e.g. What will my attendance be after missing 3 classes?" aria-label="Ask the attendance assistant">
+                    <button type="submit" class="small-primary-button">Ask</button>
+                </form>
+            </section>
+
+            <section id="reports" class="feature-panel reports-panel" aria-labelledby="reports-title">
+                <div class="reports-bar">
+                    <div class="reports-copy">
+                        <p class="section-kicker">EXPORT</p>
+                        <h2 id="reports-title">Intelligence &amp; attendance reports</h2>
+                        <p class="feature-description">Export your basic snapshot or a full Intelligence Report (subjects, Risk Radar, discrepancies, Evidence Vault, and Change History) using only real stored data.</p>
+                    </div>
+                    <div class="report-actions">
+                        <button id="download-intel-csv" class="report-button" type="button"><span aria-hidden="true">&#8595;</span> Full CSV</button>
+                        <button id="download-intel-pdf" class="report-button report-button-secondary" type="button"><span aria-hidden="true">&#8595;</span> Full PDF</button>
+                        <button id="download-csv" class="secondary-button" type="button">Basic CSV</button>
+                        <button id="download-pdf" class="secondary-button" type="button">Basic PDF</button>
+                    </div>
+                </div>
+                <p id="report-feedback" class="inline-feedback" role="status"></p>
             </section>
 
             <section id="planner" class="feature-panel planner-panel" aria-labelledby="planner-title">
                 <div class="feature-heading">
                     <div>
-                        <p class="section-kicker">PLAN BEFORE YOU BUNK</p>
+                        <p class="section-kicker">SCENARIO MODELING</p>
                         <h2 id="planner-title">Smart attendance planner</h2>
-                        <p class="feature-description">Preview scenarios from your latest manual calculator snapshot. Planner previews do not save or change attendance.</p>
+                        <p class="feature-description">Simulate future sessions from your latest manual snapshot without modifying saved records.</p>
                     </div>
                     <span id="planner-source-status" class="source-note">No calculator snapshot</span>
                 </div>
                 <form id="planner-form" class="planner-form">
                     <div class="planner-fields">
                         <div class="planner-field">
-                            <label for="planner-target">Attendance target (%)</label>
+                            <label for="planner-target">Target (%)</label>
                             <input id="planner-target" type="number" min="1" max="100" step="0.1" value="75" required>
                         </div>
                         <div class="planner-field">
-                            <label for="planner-attend">Upcoming classes to attend</label>
+                            <label for="planner-attend">Upcoming to attend</label>
                             <input id="planner-attend" type="number" min="0" step="1" value="0" required>
                         </div>
                         <div class="planner-field">
-                            <label for="planner-miss">Upcoming classes to miss</label>
+                            <label for="planner-miss">Upcoming to miss</label>
                             <input id="planner-miss" type="number" min="0" step="1" value="0" required>
                         </div>
                     </div>
@@ -418,6 +729,7 @@
                         <strong id="planner-current-status"></strong>
                         <p id="planner-current-guidance"></p>
                     </div>
+                    <div class="planner-divider" aria-hidden="true">&#8594;</div>
                     <div class="planner-preview">
                         <p class="section-kicker">PROJECTED SCENARIO</p>
                         <strong id="planner-projected-percentage"></strong>
@@ -428,11 +740,20 @@
         </main>
 
         <footer class="site-footer">
-            <span>menoozzzz attendance prediction</span>
-            <span class="footer-divider" aria-hidden="true"></span>
-            <span>Built for your next class</span>
+            <div class="site-footer-inner">
+                <span>Attendance Intelligence Engine <span class="footer-sep">·</span> menoozzzz</span>
+                <span class="footer-meta">Don't just calculate attendance. Understand, verify and protect it.</span>
+            </div>
         </footer>
     </div>
+    <script src="js/engine-core.js"></script>
+    <script src="js/storage-adapter.js"></script>
     <script src="script.js"></script>
+    <script src="js/reality-check.js"></script>
+    <script src="js/evidence-vault.js"></script>
+    <script src="js/change-history.js"></script>
+    <script src="js/risk-simulator.js"></script>
+    <script src="js/intelligence-reports.js"></script>
+    <script src="js/assistant.js"></script>
 </body>
 </html>
