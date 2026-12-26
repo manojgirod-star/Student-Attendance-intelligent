@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Attendance Intelligence Engine
 
 > Don't just calculate attendance. Understand, verify and protect it.
